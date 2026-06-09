@@ -1,0 +1,20 @@
+{
+  "node": "N8nDevNetboxdemo",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": [
+    "Development"
+  ],
+  "resources": {
+    "primaryDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-netboxdemo"
+      }
+    ],
+    "credentialDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-netboxdemo?tab=readme-ov-file#credentials"
+      }
+    ]
+  }
+}
