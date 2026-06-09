@@ -53,15 +53,433 @@ That's it. No configuration files. No code. It just works.
 
 ## Resources
 
-| Resource | Operations |
-|----------|------------|
-| Circuits | Get circuits circuit terminations list, Post circuits circuit terminations create, Delete circuits circuit terminations delete, Get circuits circuit terminations read, Patch circuits circuit terminations partial update, Put circuits circuit terminations update, Get circuits circuit types list, Post circuits circuit types create, Delete circuits circuit types delete, Get circuits circuit types read, Patch circuits circuit types partial update, Put circuits circuit types update, Get circuits circuits list, Post circuits circuits create, Delete circuits circuits delete, Get circuits circuits read, Patch circuits circuits partial update, Put circuits circuits update, Get circuits providers list, Post circuits providers create, Delete circuits providers delete, Get circuits providers read, Patch circuits providers partial update, Put circuits providers update, Get circuits providers graphs |
-| Dcim | Get dcim cables list, Post dcim cables create, Delete dcim cables delete, Get dcim cables read, Patch dcim cables partial update, Put dcim cables update, Get dcim connected device list, Get dcim console connections list, Get dcim console port templates list, Post dcim console port templates create, Delete dcim console port templates delete, Get dcim console port templates read, Patch dcim console port templates partial update, Put dcim console port templates update, Get dcim console ports list, Post dcim console ports create, Delete dcim console ports delete, Get dcim console ports read, Patch dcim console ports partial update, Put dcim console ports update, Get dcim console ports trace, Get dcim console server port templates list, Post dcim console server port templates create, Delete dcim console server port templates delete, Get dcim console server port templates read, Patch dcim console server port templates partial update, Put dcim console server port templates update, Get dcim console server ports list, Post dcim console server ports create, Delete dcim console server ports delete, Get dcim console server ports read, Patch dcim console server ports partial update, Put dcim console server ports update, Get dcim console server ports trace, Get dcim device bay templates list, Post dcim device bay templates create, Delete dcim device bay templates delete, Get dcim device bay templates read, Patch dcim device bay templates partial update, Put dcim device bay templates update, Get dcim device bays list, Post dcim device bays create, Delete dcim device bays delete, Get dcim device bays read, Patch dcim device bays partial update, Put dcim device bays update, Get dcim device roles list, Post dcim device roles create, Delete dcim device roles delete, Get dcim device roles read, Patch dcim device roles partial update, Put dcim device roles update, Get dcim device types list, Post dcim device types create, Delete dcim device types delete, Get dcim device types read, Patch dcim device types partial update, Put dcim device types update, Get dcim devices list, Post dcim devices create, Delete dcim devices delete, Get dcim devices read, Patch dcim devices partial update, Put dcim devices update, Get dcim devices graphs, Get dcim devices napalm, Get dcim front port templates list, Post dcim front port templates create, Delete dcim front port templates delete, Get dcim front port templates read, Patch dcim front port templates partial update, Put dcim front port templates update, Get dcim front ports list, Post dcim front ports create, Delete dcim front ports delete, Get dcim front ports read, Patch dcim front ports partial update, Put dcim front ports update, Get dcim front ports trace, Get dcim interface connections list, Get dcim interface templates list, Post dcim interface templates create, Delete dcim interface templates delete, Get dcim interface templates read, Patch dcim interface templates partial update, Put dcim interface templates update, Get dcim interfaces list, Post dcim interfaces create, Delete dcim interfaces delete, Get dcim interfaces read, Patch dcim interfaces partial update, Put dcim interfaces update, Get dcim interfaces graphs, Get dcim interfaces trace, Get dcim inventory items list, Post dcim inventory items create, Delete dcim inventory items delete, Get dcim inventory items read, Patch dcim inventory items partial update, Put dcim inventory items update, Get dcim manufacturers list, Post dcim manufacturers create, Delete dcim manufacturers delete, Get dcim manufacturers read, Patch dcim manufacturers partial update, Put dcim manufacturers update, Get dcim platforms list, Post dcim platforms create, Delete dcim platforms delete, Get dcim platforms read, Patch dcim platforms partial update, Put dcim platforms update, Get dcim power connections list, Get dcim power feeds list, Post dcim power feeds create, Delete dcim power feeds delete, Get dcim power feeds read, Patch dcim power feeds partial update, Put dcim power feeds update, Get dcim power outlet templates list, Post dcim power outlet templates create, Delete dcim power outlet templates delete, Get dcim power outlet templates read, Patch dcim power outlet templates partial update, Put dcim power outlet templates update, Get dcim power outlets list, Post dcim power outlets create, Delete dcim power outlets delete, Get dcim power outlets read, Patch dcim power outlets partial update, Put dcim power outlets update, Get dcim power outlets trace, Get dcim power panels list, Post dcim power panels create, Delete dcim power panels delete, Get dcim power panels read, Patch dcim power panels partial update, Put dcim power panels update, Get dcim power port templates list, Post dcim power port templates create, Delete dcim power port templates delete, Get dcim power port templates read, Patch dcim power port templates partial update, Put dcim power port templates update, Get dcim power ports list, Post dcim power ports create, Delete dcim power ports delete, Get dcim power ports read, Patch dcim power ports partial update, Put dcim power ports update, Get dcim power ports trace, Get dcim rack groups list, Post dcim rack groups create, Delete dcim rack groups delete, Get dcim rack groups read, Patch dcim rack groups partial update, Put dcim rack groups update, Get dcim rack reservations list, Post dcim rack reservations create, Delete dcim rack reservations delete, Get dcim rack reservations read, Patch dcim rack reservations partial update, Put dcim rack reservations update, Get dcim rack roles list, Post dcim rack roles create, Delete dcim rack roles delete, Get dcim rack roles read, Patch dcim rack roles partial update, Put dcim rack roles update, Get dcim racks list, Post dcim racks create, Delete dcim racks delete, Get dcim racks read, Patch dcim racks partial update, Put dcim racks update, Get dcim racks elevation, Get dcim rear port templates list, Post dcim rear port templates create, Delete dcim rear port templates delete, Get dcim rear port templates read, Patch dcim rear port templates partial update, Put dcim rear port templates update, Get dcim rear ports list, Post dcim rear ports create, Delete dcim rear ports delete, Get dcim rear ports read, Patch dcim rear ports partial update, Put dcim rear ports update, Get dcim rear ports trace, Get dcim regions list, Post dcim regions create, Delete dcim regions delete, Get dcim regions read, Patch dcim regions partial update, Put dcim regions update, Get dcim sites list, Post dcim sites create, Delete dcim sites delete, Get dcim sites read, Patch dcim sites partial update, Put dcim sites update, Get dcim sites graphs, Get dcim virtual chassis list, Post dcim virtual chassis create, Delete dcim virtual chassis delete, Get dcim virtual chassis read, Patch dcim virtual chassis partial update, Put dcim virtual chassis update |
-| Extras | Get extras custom field choices list, Get extras custom field choices read, Get extras config contexts list, Post extras config contexts create, Delete extras config contexts delete, Get extras config contexts read, Patch extras config contexts partial update, Put extras config contexts update, Get extras export templates list, Post extras export templates create, Delete extras export templates delete, Get extras export templates read, Patch extras export templates partial update, Put extras export templates update, Get extras graphs list, Post extras graphs create, Delete extras graphs delete, Get extras graphs read, Patch extras graphs partial update, Put extras graphs update, Get extras image attachments list, Post extras image attachments create, Delete extras image attachments delete, Get extras image attachments read, Patch extras image attachments partial update, Put extras image attachments update, Get extras object changes list, Get extras object changes read, Get extras reports list, Get extras reports read, Post extras reports run, Get extras scripts list, Get extras scripts read, Get extras tags list, Post extras tags create, Delete extras tags delete, Get extras tags read, Patch extras tags partial update, Put extras tags update |
-| Ipam | Get ipam aggregates list, Post ipam aggregates create, Delete ipam aggregates delete, Get ipam aggregates read, Patch ipam aggregates partial update, Put ipam aggregates update, Get ipam ip addresses list, Post ipam ip addresses create, Delete ipam ip addresses delete, Get ipam ip addresses read, Patch ipam ip addresses partial update, Put ipam ip addresses update, Get ipam prefixes list, Post ipam prefixes create, Delete ipam prefixes delete, Get ipam prefixes read, Patch ipam prefixes partial update, Put ipam prefixes update, Get ipam prefixes available ips read, Post ipam prefixes available ips create, Get a convenience method for returning available child prefixes within a parent, Post a convenience method for returning available child prefixes within a parent, Get ipam rirs list, Post ipam rirs create, Delete ipam rirs delete, Get ipam rirs read, Patch ipam rirs partial update, Put ipam rirs update, Get ipam roles list, Post ipam roles create, Delete ipam roles delete, Get ipam roles read, Patch ipam roles partial update, Put ipam roles update, Get ipam services list, Post ipam services create, Delete ipam services delete, Get ipam services read, Patch ipam services partial update, Put ipam services update, Get ipam vlan groups list, Post ipam vlan groups create, Delete ipam vlan groups delete, Get ipam vlan groups read, Patch ipam vlan groups partial update, Put ipam vlan groups update, Get ipam vlans list, Post ipam vlans create, Delete ipam vlans delete, Get ipam vlans read, Patch ipam vlans partial update, Put ipam vlans update, Get ipam vrfs list, Post ipam vrfs create, Delete ipam vrfs delete, Get ipam vrfs read, Patch ipam vrfs partial update, Put ipam vrfs update |
-| Secrets | Get this endpoint can be used to generate a new rsa key pair the keys are returned in pem format, Post secrets get session key create, Get secrets secret roles list, Post secrets secret roles create, Delete secrets secret roles delete, Get secrets secret roles read, Patch secrets secret roles partial update, Put secrets secret roles update, Get secrets secrets list, Post secrets secrets create, Delete secrets secrets delete, Get secrets secrets read, Patch secrets secrets partial update, Put secrets secrets update |
-| Tenancy | Get tenancy tenant groups list, Post tenancy tenant groups create, Delete tenancy tenant groups delete, Get tenancy tenant groups read, Patch tenancy tenant groups partial update, Put tenancy tenant groups update, Get tenancy tenants list, Post tenancy tenants create, Delete tenancy tenants delete, Get tenancy tenants read, Patch tenancy tenants partial update, Put tenancy tenants update |
-| Virtualization | Get virtualization cluster groups list, Post virtualization cluster groups create, Delete virtualization cluster groups delete, Get virtualization cluster groups read, Patch virtualization cluster groups partial update, Put virtualization cluster groups update, Get virtualization cluster types list, Post virtualization cluster types create, Delete virtualization cluster types delete, Get virtualization cluster types read, Patch virtualization cluster types partial update, Put virtualization cluster types update, Get virtualization clusters list, Post virtualization clusters create, Delete virtualization clusters delete, Get virtualization clusters read, Patch virtualization clusters partial update, Put virtualization clusters update, Get virtualization interfaces list, Post virtualization interfaces create, Delete virtualization interfaces delete, Get virtualization interfaces read, Patch virtualization interfaces partial update, Put virtualization interfaces update, Get virtualization virtual machines list, Post virtualization virtual machines create, Delete virtualization virtual machines delete, Get virtualization virtual machines read, Patch virtualization virtual machines partial update, Put virtualization virtual machines update |
+<details>
+<summary><b>Circuits</b> (25 operations)</summary>
+
+- Get Circuits Circuit Terminations List
+- Post Circuits Circuit Terminations Create
+- Delete Circuits Circuit Terminations Delete
+- Get Circuits Circuit Terminations Read
+- Patch Circuits Circuit Terminations Partial Update
+- Put Circuits Circuit Terminations Update
+- Get Circuits Circuit Types List
+- Post Circuits Circuit Types Create
+- Delete Circuits Circuit Types Delete
+- Get Circuits Circuit Types Read
+- Patch Circuits Circuit Types Partial Update
+- Put Circuits Circuit Types Update
+- Get Circuits Circuits List
+- Post Circuits Circuits Create
+- Delete Circuits Circuits Delete
+- Get Circuits Circuits Read
+- Patch Circuits Circuits Partial Update
+- Put Circuits Circuits Update
+- Get Circuits Providers List
+- Post Circuits Providers Create
+- Delete Circuits Providers Delete
+- Get Circuits Providers Read
+- Patch Circuits Providers Partial Update
+- Put Circuits Providers Update
+- Get Circuits Providers Graphs
+
+</details>
+
+<details>
+<summary><b>Dcim</b> (208 operations)</summary>
+
+- Get Dcim Cables List
+- Post Dcim Cables Create
+- Delete Dcim Cables Delete
+- Get Dcim Cables Read
+- Patch Dcim Cables Partial Update
+- Put Dcim Cables Update
+- Get Dcim Connected Device List
+- Get Dcim Console Connections List
+- Get Dcim Console Port Templates List
+- Post Dcim Console Port Templates Create
+- Delete Dcim Console Port Templates Delete
+- Get Dcim Console Port Templates Read
+- Patch Dcim Console Port Templates Partial Update
+- Put Dcim Console Port Templates Update
+- Get Dcim Console Ports List
+- Post Dcim Console Ports Create
+- Delete Dcim Console Ports Delete
+- Get Dcim Console Ports Read
+- Patch Dcim Console Ports Partial Update
+- Put Dcim Console Ports Update
+- Get Dcim Console Ports Trace
+- Get Dcim Console Server Port Templates List
+- Post Dcim Console Server Port Templates Create
+- Delete Dcim Console Server Port Templates Delete
+- Get Dcim Console Server Port Templates Read
+- Patch Dcim Console Server Port Templates Partial Update
+- Put Dcim Console Server Port Templates Update
+- Get Dcim Console Server Ports List
+- Post Dcim Console Server Ports Create
+- Delete Dcim Console Server Ports Delete
+- Get Dcim Console Server Ports Read
+- Patch Dcim Console Server Ports Partial Update
+- Put Dcim Console Server Ports Update
+- Get Dcim Console Server Ports Trace
+- Get Dcim Device Bay Templates List
+- Post Dcim Device Bay Templates Create
+- Delete Dcim Device Bay Templates Delete
+- Get Dcim Device Bay Templates Read
+- Patch Dcim Device Bay Templates Partial Update
+- Put Dcim Device Bay Templates Update
+- Get Dcim Device Bays List
+- Post Dcim Device Bays Create
+- Delete Dcim Device Bays Delete
+- Get Dcim Device Bays Read
+- Patch Dcim Device Bays Partial Update
+- Put Dcim Device Bays Update
+- Get Dcim Device Roles List
+- Post Dcim Device Roles Create
+- Delete Dcim Device Roles Delete
+- Get Dcim Device Roles Read
+- Patch Dcim Device Roles Partial Update
+- Put Dcim Device Roles Update
+- Get Dcim Device Types List
+- Post Dcim Device Types Create
+- Delete Dcim Device Types Delete
+- Get Dcim Device Types Read
+- Patch Dcim Device Types Partial Update
+- Put Dcim Device Types Update
+- Get Dcim Devices List
+- Post Dcim Devices Create
+- Delete Dcim Devices Delete
+- Get Dcim Devices Read
+- Patch Dcim Devices Partial Update
+- Put Dcim Devices Update
+- Get Dcim Devices Graphs
+- Get Dcim Devices Napalm
+- Get Dcim Front Port Templates List
+- Post Dcim Front Port Templates Create
+- Delete Dcim Front Port Templates Delete
+- Get Dcim Front Port Templates Read
+- Patch Dcim Front Port Templates Partial Update
+- Put Dcim Front Port Templates Update
+- Get Dcim Front Ports List
+- Post Dcim Front Ports Create
+- Delete Dcim Front Ports Delete
+- Get Dcim Front Ports Read
+- Patch Dcim Front Ports Partial Update
+- Put Dcim Front Ports Update
+- Get Dcim Front Ports Trace
+- Get Dcim Interface Connections List
+- Get Dcim Interface Templates List
+- Post Dcim Interface Templates Create
+- Delete Dcim Interface Templates Delete
+- Get Dcim Interface Templates Read
+- Patch Dcim Interface Templates Partial Update
+- Put Dcim Interface Templates Update
+- Get Dcim Interfaces List
+- Post Dcim Interfaces Create
+- Delete Dcim Interfaces Delete
+- Get Dcim Interfaces Read
+- Patch Dcim Interfaces Partial Update
+- Put Dcim Interfaces Update
+- Get Dcim Interfaces Graphs
+- Get Dcim Interfaces Trace
+- Get Dcim Inventory Items List
+- Post Dcim Inventory Items Create
+- Delete Dcim Inventory Items Delete
+- Get Dcim Inventory Items Read
+- Patch Dcim Inventory Items Partial Update
+- Put Dcim Inventory Items Update
+- Get Dcim Manufacturers List
+- Post Dcim Manufacturers Create
+- Delete Dcim Manufacturers Delete
+- Get Dcim Manufacturers Read
+- Patch Dcim Manufacturers Partial Update
+- Put Dcim Manufacturers Update
+- Get Dcim Platforms List
+- Post Dcim Platforms Create
+- Delete Dcim Platforms Delete
+- Get Dcim Platforms Read
+- Patch Dcim Platforms Partial Update
+- Put Dcim Platforms Update
+- Get Dcim Power Connections List
+- Get Dcim Power Feeds List
+- Post Dcim Power Feeds Create
+- Delete Dcim Power Feeds Delete
+- Get Dcim Power Feeds Read
+- Patch Dcim Power Feeds Partial Update
+- Put Dcim Power Feeds Update
+- Get Dcim Power Outlet Templates List
+- Post Dcim Power Outlet Templates Create
+- Delete Dcim Power Outlet Templates Delete
+- Get Dcim Power Outlet Templates Read
+- Patch Dcim Power Outlet Templates Partial Update
+- Put Dcim Power Outlet Templates Update
+- Get Dcim Power Outlets List
+- Post Dcim Power Outlets Create
+- Delete Dcim Power Outlets Delete
+- Get Dcim Power Outlets Read
+- Patch Dcim Power Outlets Partial Update
+- Put Dcim Power Outlets Update
+- Get Dcim Power Outlets Trace
+- Get Dcim Power Panels List
+- Post Dcim Power Panels Create
+- Delete Dcim Power Panels Delete
+- Get Dcim Power Panels Read
+- Patch Dcim Power Panels Partial Update
+- Put Dcim Power Panels Update
+- Get Dcim Power Port Templates List
+- Post Dcim Power Port Templates Create
+- Delete Dcim Power Port Templates Delete
+- Get Dcim Power Port Templates Read
+- Patch Dcim Power Port Templates Partial Update
+- Put Dcim Power Port Templates Update
+- Get Dcim Power Ports List
+- Post Dcim Power Ports Create
+- Delete Dcim Power Ports Delete
+- Get Dcim Power Ports Read
+- Patch Dcim Power Ports Partial Update
+- Put Dcim Power Ports Update
+- Get Dcim Power Ports Trace
+- Get Dcim Rack Groups List
+- Post Dcim Rack Groups Create
+- Delete Dcim Rack Groups Delete
+- Get Dcim Rack Groups Read
+- Patch Dcim Rack Groups Partial Update
+- Put Dcim Rack Groups Update
+- Get Dcim Rack Reservations List
+- Post Dcim Rack Reservations Create
+- Delete Dcim Rack Reservations Delete
+- Get Dcim Rack Reservations Read
+- Patch Dcim Rack Reservations Partial Update
+- Put Dcim Rack Reservations Update
+- Get Dcim Rack Roles List
+- Post Dcim Rack Roles Create
+- Delete Dcim Rack Roles Delete
+- Get Dcim Rack Roles Read
+- Patch Dcim Rack Roles Partial Update
+- Put Dcim Rack Roles Update
+- Get Dcim Racks List
+- Post Dcim Racks Create
+- Delete Dcim Racks Delete
+- Get Dcim Racks Read
+- Patch Dcim Racks Partial Update
+- Put Dcim Racks Update
+- Get Dcim Racks Elevation
+- Get Dcim Rear Port Templates List
+- Post Dcim Rear Port Templates Create
+- Delete Dcim Rear Port Templates Delete
+- Get Dcim Rear Port Templates Read
+- Patch Dcim Rear Port Templates Partial Update
+- Put Dcim Rear Port Templates Update
+- Get Dcim Rear Ports List
+- Post Dcim Rear Ports Create
+- Delete Dcim Rear Ports Delete
+- Get Dcim Rear Ports Read
+- Patch Dcim Rear Ports Partial Update
+- Put Dcim Rear Ports Update
+- Get Dcim Rear Ports Trace
+- Get Dcim Regions List
+- Post Dcim Regions Create
+- Delete Dcim Regions Delete
+- Get Dcim Regions Read
+- Patch Dcim Regions Partial Update
+- Put Dcim Regions Update
+- Get Dcim Sites List
+- Post Dcim Sites Create
+- Delete Dcim Sites Delete
+- Get Dcim Sites Read
+- Patch Dcim Sites Partial Update
+- Put Dcim Sites Update
+- Get Dcim Sites Graphs
+- Get Dcim Virtual Chassis List
+- Post Dcim Virtual Chassis Create
+- Delete Dcim Virtual Chassis Delete
+- Get Dcim Virtual Chassis Read
+- Patch Dcim Virtual Chassis Partial Update
+- Put Dcim Virtual Chassis Update
+
+</details>
+
+<details>
+<summary><b>Extras</b> (39 operations)</summary>
+
+- Get Extras Custom Field Choices List
+- Get Extras Custom Field Choices Read
+- Get Extras Config Contexts List
+- Post Extras Config Contexts Create
+- Delete Extras Config Contexts Delete
+- Get Extras Config Contexts Read
+- Patch Extras Config Contexts Partial Update
+- Put Extras Config Contexts Update
+- Get Extras Export Templates List
+- Post Extras Export Templates Create
+- Delete Extras Export Templates Delete
+- Get Extras Export Templates Read
+- Patch Extras Export Templates Partial Update
+- Put Extras Export Templates Update
+- Get Extras Graphs List
+- Post Extras Graphs Create
+- Delete Extras Graphs Delete
+- Get Extras Graphs Read
+- Patch Extras Graphs Partial Update
+- Put Extras Graphs Update
+- Get Extras Image Attachments List
+- Post Extras Image Attachments Create
+- Delete Extras Image Attachments Delete
+- Get Extras Image Attachments Read
+- Patch Extras Image Attachments Partial Update
+- Put Extras Image Attachments Update
+- Get Extras Object Changes List
+- Get Extras Object Changes Read
+- Get Extras Reports List
+- Get Extras Reports Read
+- Post Extras Reports Run
+- Get Extras Scripts List
+- Get Extras Scripts Read
+- Get Extras Tags List
+- Post Extras Tags Create
+- Delete Extras Tags Delete
+- Get Extras Tags Read
+- Patch Extras Tags Partial Update
+- Put Extras Tags Update
+
+</details>
+
+<details>
+<summary><b>Ipam</b> (58 operations)</summary>
+
+- Get Ipam Aggregates List
+- Post Ipam Aggregates Create
+- Delete Ipam Aggregates Delete
+- Get Ipam Aggregates Read
+- Patch Ipam Aggregates Partial Update
+- Put Ipam Aggregates Update
+- Get Ipam Ip Addresses List
+- Post Ipam Ip Addresses Create
+- Delete Ipam Ip Addresses Delete
+- Get Ipam Ip Addresses Read
+- Patch Ipam Ip Addresses Partial Update
+- Put Ipam Ip Addresses Update
+- Get Ipam Prefixes List
+- Post Ipam Prefixes Create
+- Delete Ipam Prefixes Delete
+- Get Ipam Prefixes Read
+- Patch Ipam Prefixes Partial Update
+- Put Ipam Prefixes Update
+- Get Ipam Prefixes Available Ips Read
+- Post Ipam Prefixes Available Ips Create
+- Get A convenience method for returning available child prefixes within a parent
+- Post A convenience method for returning available child prefixes within a parent
+- Get Ipam Rirs List
+- Post Ipam Rirs Create
+- Delete Ipam Rirs Delete
+- Get Ipam Rirs Read
+- Patch Ipam Rirs Partial Update
+- Put Ipam Rirs Update
+- Get Ipam Roles List
+- Post Ipam Roles Create
+- Delete Ipam Roles Delete
+- Get Ipam Roles Read
+- Patch Ipam Roles Partial Update
+- Put Ipam Roles Update
+- Get Ipam Services List
+- Post Ipam Services Create
+- Delete Ipam Services Delete
+- Get Ipam Services Read
+- Patch Ipam Services Partial Update
+- Put Ipam Services Update
+- Get Ipam Vlan Groups List
+- Post Ipam Vlan Groups Create
+- Delete Ipam Vlan Groups Delete
+- Get Ipam Vlan Groups Read
+- Patch Ipam Vlan Groups Partial Update
+- Put Ipam Vlan Groups Update
+- Get Ipam Vlans List
+- Post Ipam Vlans Create
+- Delete Ipam Vlans Delete
+- Get Ipam Vlans Read
+- Patch Ipam Vlans Partial Update
+- Put Ipam Vlans Update
+- Get Ipam Vrfs List
+- Post Ipam Vrfs Create
+- Delete Ipam Vrfs Delete
+- Get Ipam Vrfs Read
+- Patch Ipam Vrfs Partial Update
+- Put Ipam Vrfs Update
+
+</details>
+
+<details>
+<summary><b>Secrets</b> (14 operations)</summary>
+
+- Get This endpoint can be used to generate a new RSA key pair The keys are returned in PEM format
+- Post Secrets Get Session Key Create
+- Get Secrets Secret Roles List
+- Post Secrets Secret Roles Create
+- Delete Secrets Secret Roles Delete
+- Get Secrets Secret Roles Read
+- Patch Secrets Secret Roles Partial Update
+- Put Secrets Secret Roles Update
+- Get Secrets Secrets List
+- Post Secrets Secrets Create
+- Delete Secrets Secrets Delete
+- Get Secrets Secrets Read
+- Patch Secrets Secrets Partial Update
+- Put Secrets Secrets Update
+
+</details>
+
+<details>
+<summary><b>Tenancy</b> (12 operations)</summary>
+
+- Get Tenancy Tenant Groups List
+- Post Tenancy Tenant Groups Create
+- Delete Tenancy Tenant Groups Delete
+- Get Tenancy Tenant Groups Read
+- Patch Tenancy Tenant Groups Partial Update
+- Put Tenancy Tenant Groups Update
+- Get Tenancy Tenants List
+- Post Tenancy Tenants Create
+- Delete Tenancy Tenants Delete
+- Get Tenancy Tenants Read
+- Patch Tenancy Tenants Partial Update
+- Put Tenancy Tenants Update
+
+</details>
+
+<details>
+<summary><b>Virtualization</b> (30 operations)</summary>
+
+- Get Virtualization Cluster Groups List
+- Post Virtualization Cluster Groups Create
+- Delete Virtualization Cluster Groups Delete
+- Get Virtualization Cluster Groups Read
+- Patch Virtualization Cluster Groups Partial Update
+- Put Virtualization Cluster Groups Update
+- Get Virtualization Cluster Types List
+- Post Virtualization Cluster Types Create
+- Delete Virtualization Cluster Types Delete
+- Get Virtualization Cluster Types Read
+- Patch Virtualization Cluster Types Partial Update
+- Put Virtualization Cluster Types Update
+- Get Virtualization Clusters List
+- Post Virtualization Clusters Create
+- Delete Virtualization Clusters Delete
+- Get Virtualization Clusters Read
+- Patch Virtualization Clusters Partial Update
+- Put Virtualization Clusters Update
+- Get Virtualization Interfaces List
+- Post Virtualization Interfaces Create
+- Delete Virtualization Interfaces Delete
+- Get Virtualization Interfaces Read
+- Patch Virtualization Interfaces Partial Update
+- Put Virtualization Interfaces Update
+- Get Virtualization Virtual Machines List
+- Post Virtualization Virtual Machines Create
+- Delete Virtualization Virtual Machines Delete
+- Get Virtualization Virtual Machines Read
+- Patch Virtualization Virtual Machines Partial Update
+- Put Virtualization Virtual Machines Update
+
+</details>
 
 ---
 

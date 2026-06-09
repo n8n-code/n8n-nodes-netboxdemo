@@ -9,14 +9,14 @@ import { virtualizationDescription } from './resources/virtualization';
 
 export class Netboxdemo implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'netboxdemo',
+		displayName: 'Netboxdemo',
 		name: 'N8nDevNetboxdemo',
 		icon: { light: 'file:./netboxdemo.svg', dark: 'file:./netboxdemo.dark.svg' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
 		description: 'API to access NetBox',
-		defaults: { name: 'netboxdemo' },
+		defaults: { name: 'Netboxdemo' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],

@@ -8,7 +8,7 @@ import type {
 export class NetboxdemoApi implements ICredentialType {
 	name = 'N8nDevNetboxdemoApi';
 
-	displayName = 'netboxdemo API';
+	displayName = 'Netboxdemo API';
 
 	icon: Icon = { light: 'file:../nodes/Netboxdemo/netboxdemo.svg', dark: 'file:../nodes/Netboxdemo/netboxdemo.dark.svg' };
 
@@ -22,7 +22,7 @@ export class NetboxdemoApi implements ICredentialType {
 			default: 'https://netboxdemo.com/api',
 			required: true,
 			placeholder: 'https://netboxdemo.com/api',
-			description: 'The base URL of your netboxdemo API server',
+			description: 'The base URL of your Netboxdemo API server',
 		},
 		{
 			displayName: 'API Key',
